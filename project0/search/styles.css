@@ -1,0 +1,134 @@
+ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+li {
+    margin: 10px;
+}
+
+/* unvisited link */
+a:link {
+    color: black;
+    text-decoration: none;
+}
+
+/* visited link */
+a:visited {
+    color: black;
+}
+
+/* mouse over link */
+a:hover {
+    color: black;
+    text-decoration: underline;
+}
+
+/* selected link */
+a:active {
+    color: black;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.round {
+    display: flex;
+    z-index: 3;
+    position: relative;
+    min-height: 44px;
+    border: 1px solid #303134;
+    background: #ffffff;
+    box-shadow: none;
+    border-radius: 24px;
+    margin: 0 auto;
+    margin-top: 30px;
+    width: 638px;
+    max-width: 584px;
+}
+
+.srch input[type="submit"] {
+    background-color: #ffffff;
+    border: 1px solid #303134;
+    border-radius: 4px;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin: 11px 4px;
+    padding: 0 16px;
+    line-height: 27px;
+    height: 36px;
+    min-width: 54px;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+.head {
+    background: none;
+    color: #f28b82;
+
+    color: #d93025;
+    font-size: 20px;
+    margin: 25px 35px;
+}
+
+.line {
+    border-bottom: 1px solid #949494;
+}
+
+.row-input {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.left {
+    width: 200px;
+}
+
+.dev-margin {
+    margin: 20px;
+    margin-left: 30px;
+}
+
+.right input[type=text] {
+    width: 535px;
+    height: 30px;
+    text-align: left;
+    border: 1px solid #5f6368;
+    color: #5f5f5f;
+    -webkit-border-radius: 1px;
+    -moz-border-radius: 1px;
+    border-radius: 1px;
+    border: 1px solid #838383;
+    border-top: 1px solid #c0c0c0;
+    font-size: 13px;
+    padding: 1px 8px;
+}
+
+.but {
+    float: right;
+    margin: 10px 0;
+    padding: 0 12px;
+    background: #8ab4f8;
+    border-color: #8ab4f8;
+    color: #202124;
+    border-radius: 2px;
+    cursor: default;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+    align-items: center;
+}
+
+.gap {
+    margin-left: 625px;
+}
